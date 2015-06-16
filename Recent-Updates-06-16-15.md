@@ -1,5 +1,6 @@
 **Fixed:**
 
+* Added new herobox image and caption boxes
 * Images now responsive to small screens
 * Stashed language feature (until further instructions)
 * Enlarged text on “What is SelectUSA?”
