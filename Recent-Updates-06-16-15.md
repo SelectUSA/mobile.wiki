@@ -12,8 +12,8 @@
 * Added list buttons for side menu on Testimonials, Industries, and 2015 Summit pages. This way, it will be easier to navigate between pages in the mobile view by having a dropdown. 
 * Refactored JS files/code
 * Included local copy of the 2015 Summit logo, due to the broken [Summit Site link](http://www.selectusasummit.com/templates/susa_2015_v1/images/logo-52776599.png)
-*Added the GovDelivery Overlay on homepage
-*The USA Search box will automatically be enabled in production 
+* Added the GovDelivery Overlay on homepage
+* The USA Search box will automatically be enabled in production 
 
 **Still need to fix:**
 
