@@ -6,3 +6,4 @@
 * Improved Federal Incentives filtering and search
 * re-added the Events Calendar
 * Improved mobile nav so all items are listed
+* added hi-res logo
